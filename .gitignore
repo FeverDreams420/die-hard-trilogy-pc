@@ -1,0 +1,6 @@
+build/
+disc/
+bu00/
+bu10/
+# commit the game code was imported from
+src/dh1/IMPORTED_FROM
